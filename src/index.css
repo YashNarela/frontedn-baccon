@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+/* Add to your CSS file */
+.table-container {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.responsive-table {
+  min-width: 640px; /* Ensures table doesn't get too narrow */
+}
